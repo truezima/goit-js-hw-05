@@ -1,7 +1,7 @@
 const getTotalBalanceByGender = (users, gender) => {
  
- const usersGender = users.filter(user => user.gender === gender);
- return usersGender.reduce((previousValue, user) => previousValue + user.balance, 0); 
+
+ return users.filter(user => user.gender === gender).reduce((previousValue, user) => previousValue + user.balance, 0); 
 }
 
 const clients = [

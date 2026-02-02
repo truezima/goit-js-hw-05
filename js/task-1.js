@@ -1,11 +1,7 @@
 const getUserNames = (users) => {
-    let usersNames=[];
-     users.forEach((user) => {
-        usersNames.push(user.name);
-       }
- )
- return usersNames;
-}
+ return users.map(user => user.name)
+};
+
 
 
 
